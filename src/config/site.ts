@@ -3,7 +3,7 @@
  */
 export const SITE = {
   /** Where visitors write to Quickly. Placeholder: replace with Quickly's real address. */
-  contactEmail: 'contact@example.com',
+  contactEmail: 'ahmedalaoui@getquickly.app',
 
   /**
    * Where "Get Started" sends visitors. While there is no app, it scrolls to the services.

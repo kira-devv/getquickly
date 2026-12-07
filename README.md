@@ -20,7 +20,7 @@ npm run lint      # oxlint
 
 | Setting | Now | Change to |
 |---|---|---|
-| `contactEmail` | `contact@example.com` (placeholder) | Quickly's real address |
+| `contactEmail` | `ahmedalaoui@getquickly.app` (placeholder) | Quickly's real address |
 | `getStartedHref` | `#services` (scrolls to services) | Your app or waitlist URL, when one exists |
 | `becomeProviderHref` | empty, so it opens an email to `contactEmail` | A provider sign-up form URL |
 | `social` | Each network's home page | Quickly's real profiles |
