@@ -1,0 +1,92 @@
+.cta-wrap {
+  padding: 10px 0 40px;
+}
+.cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  min-height: 118px;
+  padding: 8px 32px 8px 0;
+  border-radius: 30px;
+  background: var(--grad-dark);
+  color: var(--white);
+  box-shadow: 0 22px 44px rgb(6 78 59 / 0.28);
+  overflow: hidden;
+  isolation: isolate;
+}
+.cta::after {
+  /* Moving sheen on hover. */
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / 0.1) 50%, transparent 70%);
+  transform: translateX(-100%);
+  transition: transform 1s var(--ease);
+}
+.cta:hover::after {
+  transform: translateX(100%);
+}
+.cta__skyline {
+  position: absolute;
+  right: 18%;
+  bottom: 0;
+  z-index: -1;
+  width: 46%;
+  height: 80%;
+  color: rgb(0 40 20 / 0.28);
+}
+.cta__rocket {
+  flex-shrink: 0;
+  width: 160px;
+  height: auto;
+  margin-left: 12px;
+  -webkit-mask-image: radial-gradient(ellipse 62% 64% at 55% 50%, #000 60%, transparent 100%);
+  mask-image: radial-gradient(ellipse 62% 64% at 55% 50%, #000 60%, transparent 100%);
+  transition: transform 0.6s var(--ease);
+}
+.cta:hover .cta__rocket {
+  transform: translate(6px, -6px) rotate(-4deg);
+}
+.cta__text h2 {
+  color: var(--white);
+  font-size: clamp(1.5rem, 1.1rem + 1.4vw, 2.1rem);
+  font-weight: 600;
+}
+.cta__text p {
+  margin-top: 4px;
+  font-size: clamp(0.98rem, 0.9rem + 0.3vw, 1.12rem);
+  color: rgb(255 255 255 / 0.92);
+}
+.cta__btn {
+  margin-left: auto;
+  --btn-pad-x: 26px;
+  min-height: 50px;
+  font-size: 1.05rem;
+}
+.cta__btn:hover {
+  background: #f0fdf4;
+}
+
+@media (max-width: 760px) {
+  .cta {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    padding: 20px 22px 28px;
+  }
+  .cta__rocket {
+    margin: 0;
+    width: 130px;
+  }
+  .cta__btn {
+    margin: 4px 0 0;
+  }
+  .cta__skyline {
+    right: 0;
+    width: 100%;
+    height: 50%;
+  }
+}
